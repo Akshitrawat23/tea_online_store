@@ -27,6 +27,9 @@ The project was developed using AI-assisted prompting, with a focus on frontend 
 
 ## 📁 Project Structure
 
+## 📸 Screenshot
+
+![Mistvale Website Screenshot](Screenshot%20%28296%29.png)
 ```text
 tea_online_store/
 │
