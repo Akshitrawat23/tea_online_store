@@ -1,0 +1,231 @@
+<html>
+<head>
+<title>Mistvale Tea Co. | Hill-grown tea, honestly made.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Discover thoughtfully selected teas and gifts from Mistvale Tea Co. Hill-grown tea, honestly made.">
+<link rel="canonical" href="https://mistvale.example/">
+<meta property="og:title" content="Mistvale Tea Co. | Hill-grown tea, honestly made."><meta property="og:description" content="Hill-grown tea, honestly made."><meta property="og:type" content="website"><meta property="og:image" content="images/hero-banner.png"><meta name="twitter:card" content="summary_large_image">
+<meta charset="utf-8">
+
+
+
+<style>
+:root{--tea:#1f3d2b;--leaf:#4f7942;--cream:#f6f1e7;--parchment:#ebe2cf;--saffron:#d9962b;--ink:#1b1b1b;--error:#b3261e;--white:#fffdf8;--muted:#555b54;--line:#d8d0bf;--radius:12px;--shadow:0 8px 24px rgba(31,61,43,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 'DM Sans',sans-serif;text-align:left}img{max-width:100%;height:auto}button,input,select{font:inherit}a{color:var(--tea);text-underline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}.wrapper{width:min(1200px,calc(100% - 32px));margin:0 auto}.announce{background:var(--tea);color:var(--white);padding:8px 16px;text-align:center;font-size:14px}.header{background:var(--white);padding:12px 0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.header .wrapper{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.header img{width:150px;max-height:52px;object-fit:contain}.nav{display:flex;gap:16px;flex-wrap:wrap}.nav a{color:var(--tea);text-decoration:none;font-weight:600;font-size:15px}.search{padding:10px 12px;border-radius:8px;border:1px solid #888;width:180px;min-height:44px;background:var(--white)}.cart-icon{color:var(--tea);font-size:22px;cursor:pointer;position:relative;min-width:44px;min-height:44px;display:inline-flex;align-items:center}#cart-count{background:var(--saffron);color:var(--ink);border-radius:999px;font-size:13px;padding:2px 7px;position:absolute;top:0;right:-8px}.hero{background:var(--parchment) url('images/hero-banner.png') center/cover no-repeat;min-height:430px;display:flex;align-items:center;justify-content:flex-start;padding:48px max(24px,calc((100vw - 1200px)/2));position:relative}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(246,241,231,.97),rgba(246,241,231,.85) 45%,rgba(246,241,231,.1))}.hero>div{position:relative;max-width:680px}.hero-title{font:600 clamp(40px,5vw,64px)/1.1 'Playfair Display',serif;color:var(--tea);text-shadow:none}.hero p{color:var(--ink);font-size:18px;max-width:620px}.shark{display:none}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;background:var(--tea);color:var(--white);padding:11px 18px;border:1px solid var(--tea);border-radius:8px;cursor:pointer;font-weight:700;font-size:15px;text-decoration:none;box-shadow:none;transition:background-color 180ms ease,transform 180ms ease,box-shadow 180ms ease}.btn:hover{background:#294d37;transform:translateY(-2px);box-shadow:var(--shadow)}.btn:active{transform:translateY(0)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.sale{background:var(--parchment);padding:10px;text-align:center;color:var(--tea);font-size:14px}.blink{animation:none}h1.section{font:600 clamp(28px,3vw,40px)/1.2 'Playfair Display',serif;color:var(--tea);text-align:left;margin:32px 0 16px}.filters{margin:24px 0 16px;display:flex;gap:8px;flex-wrap:wrap}.filter{display:inline-block;padding:8px 14px;border:1px solid var(--line);background:var(--white);border-radius:999px;cursor:pointer;font-size:15px;color:var(--tea)}.filter.active,.filter:hover{background:var(--tea);color:var(--white)}select{padding:10px;border:1px solid #888;border-radius:8px;background:var(--white);min-height:44px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.card{margin:0;padding:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;position:relative;display:flex;flex-direction:column;transition:transform 180ms ease,box-shadow 180ms ease}.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.card img{width:100%;aspect-ratio:1/1;object-fit:cover;cursor:pointer}.card h5{font:600 20px/1.3 'Playfair Display',serif;color:var(--tea);margin:12px 14px 6px}.card .desc{font-size:15px;color:var(--muted);margin:0 14px 12px}.card .price{font-size:18px;color:var(--tea);font-weight:700;margin:0 14px 12px}.card .stars{color:var(--tea);font-size:14px;margin:0 14px 8px}.card .add-btn{display:inline-flex;margin:0 14px 14px;align-self:stretch}.heart{position:absolute;top:12px;right:12px;color:var(--tea);font-size:20px;cursor:pointer;background:var(--white);border-radius:50%;padding:8px}.heart.liked{color:var(--leaf)}.badge-oos{background:var(--error);color:white;font-size:13px;padding:4px 8px;margin:0 14px 10px;border-radius:6px;align-self:flex-start}#quickview{display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(640px,calc(100% - 32px));max-height:90vh;overflow:auto;background:var(--cream);padding:24px;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);z-index:60}#quickview .close{position:absolute;top:8px;right:12px;cursor:pointer;font-size:26px;color:var(--tea)}#quickview img{width:min(240px,100%);aspect-ratio:1;object-fit:cover}#qv-body{padding-top:18px}#cart{position:fixed;top:0;right:-500px;width:min(420px,100%);height:100%;background:var(--cream);box-shadow:-10px 0 40px rgba(0,0,0,.2);padding:24px;z-index:60;overflow:auto;transition:right 220ms ease}#cart h2{font:600 30px 'Playfair Display',serif;color:var(--tea)}.cart-line{border-bottom:1px solid var(--line);padding:12px 0;text-align:left}.qty{width:58px;min-height:36px;border:1px solid var(--line);border-radius:6px;padding:4px}.ship-bar{background:var(--parchment);height:8px;border-radius:5px;overflow:hidden}.ship-fill{background:var(--leaf);height:8px;border-radius:5px}.pincode,.reviews{padding:48px 0}.review{display:inline-block;width:min(300px,100%);margin:10px;padding:20px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);font-style:italic;vertical-align:top}.review b{color:var(--tea)}#popup{display:none;position:fixed;inset:0;background:rgba(27,27,27,.55);z-index:100;padding:24px}#popup .box{max-width:460px;margin:10vh auto;background:var(--cream);padding:28px;position:relative;border-radius:var(--radius)}#popup .x{position:absolute;right:14px;top:8px;color:var(--tea);font-size:28px;cursor:pointer}.footer{background:var(--tea);color:var(--white);padding:32px 0;margin-top:48px}.footer h1{font:600 30px 'Playfair Display',serif;color:var(--white)}.footer a{color:var(--white)}.legal{font-size:13px;color:#e2e7df}.footer p{overflow-wrap:anywhere}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.header .wrapper{justify-content:center}.search{width:160px}}
+@media(max-width:600px){.wrapper{width:calc(100% - 32px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card h5{font-size:18px;margin:10px}.card .desc,.card .price,.card .stars{margin-left:10px;margin-right:10px}.card .desc{font-size:14px}.card .add-btn{margin:0 10px 10px}.hero{min-height:400px;padding:32px 20px}.hero-title{font-size:clamp(40px,11vw,54px)}.nav{justify-content:center}.header .wrapper{gap:10px}.search{width:150px}.pincode,.reviews{padding:32px 0}.review{margin:8px 0;width:100%}}
+@media(max-width:380px){.grid{gap:8px}.card h5{font-size:16px}.search{width:125px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Mistvale Tea Co.","url":"https://mistvale.example","email":"hello@mistvale.example","telephone":"+91 90000 12345","address":{"@type":"PostalAddress","streetAddress":"14 Hill Cart Road","addressLocality":"Siliguri","addressRegion":"West Bengal","postalCode":"734001","addressCountry":"IN"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does delivery take?","acceptedAnswer":{"@type":"Answer","text":"2 to 5 working days depending on your pincode. Use the delivery check to see yours."}},{"@type":"Question","name":"Can I return tea?","acceptedAnswer":{"@type":"Answer","text":"Unopened packs can be returned within 7 days of delivery. Opened tea cannot be returned for hygiene reasons."}},{"@type":"Question","name":"How should I store my tea?","acceptedAnswer":{"@type":"Answer","text":"In an airtight container, away from light, heat and strong smells. It tastes best within 6 months of opening."}},{"@type":"Question","name":"Is Chamomile & Tulsi caffeine-free?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is a caffeine-free herbal blend."}},{"@type":"Question","name":"Do you ship outside India?","acceptedAnswer":{"@type":"Answer","text":"Not yet. We currently deliver within India only."}},{"@type":"Question","name":"Can I send tea as a gift?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Tea Lover's Sampler comes in a wooden gift box with a brewing guide."}}]}</script>
+</head>
+<body>
+
+<div class="announce">Hill-grown tea, honestly made. · Delivery across India</div>
+
+<div class="header">
+  <div class="wrapper">
+    <img src="images/logo.png" alt="Mistvale Tea Co. logo">
+    <div class="nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#faq">FAQs</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <input class="search" id="search" placeholder="Search teas...">
+    <button class="btn cart-icon" type="button" onclick="openCart()" aria-label="Open shopping cart">Cart <span id="cart-count">0</span></button>
+  </div>
+</div>
+
+<div class="hero">
+  <div>
+    <h1 class="hero-title">Hill-grown tea, honestly made.</h1>
+    <p>Thoughtfully selected black, green and herbal teas for a slower, more considered cup.</p>
+    
+    <div class="btn" onclick="document.getElementById('shop').scrollIntoView()">Shop the teas</div>
+  </div>
+</div>
+<div class="wrapper" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:20px 0" aria-label="Shopping promises">
+  <div style="background:var(--white);padding:12px;border-left:3px solid var(--leaf);border-radius:8px">GST-inclusive prices</div>
+  <div style="background:var(--white);padding:12px;border-left:3px solid var(--leaf);border-radius:8px">7-day returns on unopened packs</div>
+  <div style="background:var(--white);padding:12px;border-left:3px solid var(--leaf);border-radius:8px">Delivery in 2–5 working days where serviceable</div>
+  <div style="background:var(--white);padding:12px;border-left:3px solid var(--leaf);border-radius:8px">Thoughtful tea gifts</div>
+</div>
+<div class="sale">A considered cup starts with thoughtfully selected leaves.</div>
+
+<div class="wrapper" id="shop">
+  <h2 class="section">Our Teas</h2>
+  <div class="filters">
+    <div class="filter active" onclick="filterProducts('all', this)">All</div>
+    <div class="filter" onclick="filterProducts('Black', this)">Black</div>
+    <div class="filter" onclick="filterProducts('green', this)">Green</div>
+    <div class="filter" onclick="filterProducts('Herbal', this)">Herbal</div>
+    <div class="filter" onclick="filterProducts('Gifts', this)">Gifts</div>
+    &nbsp;&nbsp;
+    <select id="sort" onchange="sortProducts()">
+      <option value="default">Sort</option>
+      <option value="low">Price: Low to High</option>
+      <option value="high">Price: High to Low</option>
+      <option value="name">Name</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<div id="quickview">
+  <div class="close" onclick="document.getElementById('quickview').style.display='none'">&times;</div>
+  <div id="qv-body"></div>
+</div>
+
+<div id="cart">
+  <div style="text-align:right;cursor:pointer" onclick="closeCart()">&times; close</div>
+  <h2>Your Cart</h2>
+  <div id="ship-msg"></div>
+  <div class="ship-bar"><div class="ship-fill" id="ship-fill"></div></div>
+  <div id="cart-items"></div>
+  <input id="coupon" placeholder="Coupon code">
+  <div class="btn" onclick="applyCoupon()">APPLY</div>
+  <div id="totals"></div>
+  <br>
+  <button class="btn" id="checkout" type="button">Checkout</button>
+</div>
+
+<!-- Checkout contract: the backend reads this form. Do not rename it or its fields. -->
+<form id="checkout-form" action="https://mistvale.example/cart/checkout" method="POST" style="display:none">
+  <input type="hidden" name="items">
+  <input type="hidden" name="coupon">
+</form>
+
+<div class="wrapper pincode">
+  <h3>Check delivery</h3>
+  <input id="pin" placeholder="Enter pincode">
+  <div class="btn" onclick="checkPin()">CHECK</div>
+  <div id="pin-result"></div>
+</div>
+
+<div class="wrapper reviews">
+  <h2 class="section">Notes from tea drinkers</h2>
+  <div class="review">"Best masala chai I have ever had. Tastes like my nani's kitchen." <br><b>- Ananya, Pune</b></div>
+  <div class="review">"The Darjeeling first flush is so fresh. Packaging was lovely too." <br><b>- Rohit, Bengaluru</b></div>
+  <div class="review">"Bought the sampler as a gift and now my whole family is hooked." <br><b>- Meera, Kochi</b></div>
+</div>
+
+<section class="wrapper" id="faq" style="padding:40px 0"><h2 class="section">Tea, answered</h2>
+<details style="background:var(--white);padding:16px;margin:8px 0;border-radius:8px"><summary>How long does delivery take?</summary><p>2 to 5 working days depending on your pincode. Use the delivery check to see yours.</p></details>
+<details style="background:var(--white);padding:16px;margin:8px 0;border-radius:8px"><summary>Can I return tea?</summary><p>Unopened packs can be returned within 7 days of delivery. Opened tea cannot be returned for hygiene reasons.</p></details>
+<details style="background:var(--white);padding:16px;margin:8px 0;border-radius:8px"><summary>How should I store my tea?</summary><p>In an airtight container, away from light, heat and strong smells. It tastes best within 6 months of opening.</p></details>
+<details style="background:var(--white);padding:16px;margin:8px 0;border-radius:8px"><summary>Is Chamomile &amp; Tulsi caffeine-free?</summary><p>Yes, it is a caffeine-free herbal blend.</p></details>
+<details style="background:var(--white);padding:16px;margin:8px 0;border-radius:8px"><summary>Do you ship outside India?</summary><p>Not yet. We currently deliver within India only.</p></details>
+<details style="background:var(--white);padding:16px;margin:8px 0;border-radius:8px"><summary>Can I send tea as a gift?</summary><p>Yes. The Tea Lover's Sampler comes in a wooden gift box with a brewing guide.</p></details></section>
+<section class="wrapper" style="background:var(--tea);color:var(--white);padding:28px;border-radius:12px;margin:32px auto"><h2 style="font:600 clamp(28px,3vw,36px) 'Playfair Display',serif;color:var(--white)">Letters for tea lovers</h2><p>Occasional notes from Mistvale. No pop-ups, just tea.</p><label for="nl-email">Email address</label> <input id="nl-email" type="email" required placeholder="you@example.com" style="padding:12px;border-radius:8px;border:1px solid var(--line);min-height:44px"><button class="btn" type="button" onclick="subscribe()">Sign me up</button><p id="nl-msg" role="status" aria-live="polite"></p></section>
+
+<div class="footer" id="contact">
+  <h2>Mistvale</h2>
+  <p>Mistvale Tea Co. &middot; 14 Hill Cart Road, Siliguri, West Bengal 734001 &middot; hello@mistvale.example &middot; +91 90000 12345</p>
+  <p><a href="https://instagram.com/mistvale.example" rel="noopener noreferrer">Instagram</a></p>
+  <!-- LEGAL: approved wording, do not edit (ref MV-LGL-07) -->
+  <p class="legal">All prices are inclusive of GST. Returns are accepted within 7 days of delivery on unopened packs only; opened tea cannot be returned for hygiene reasons. Tea colour and flavour may vary slightly between harvests.</p>
+  <p class="legal">&copy; 2020 MistVale. All right reserved.</p>
+</div>
+
+<script>
+// product data - comes from backend, DO NOT CHANGE ids, names or prices
+const PRODUCTS = [
+  { id: 101, name: "Assam Breakfast Black Tea", category: "Black", price: 349, stock: 40, image: "images/p101.png", desc: "Strong, malty CTC tea from Upper Assam estates. Perfect with milk and a little sugar in the morning." },
+  { id: 102, name: "Darjeeling First Flush", category: "Black", price: 1299, stock: 12, image: "images/p102.png", desc: "Delicate, floral spring harvest leaves with a muscatel note. Best without milk.", rating: 4.8, reviews: 128 },
+  { id: 103, name: "Kashmiri Kahwa", category: "Green", price: 549, stock: 25, image: "images/p103.png", desc: "Green tea with saffron, cardamom, cinnamon and almond flakes." },
+  { id: 104, name: "Masala Chai Blend", category: "Black", price: 399, stock: 60, image: "images/p104.png", desc: "Bold Assam leaves with ginger, cardamom, clove and black pepper. Our bestseller.", rating: 4.7, reviews: 342 },
+  { id: 105, name: "Nilgiri Green Tea", category: "Green", price: 449, stock: 30, image: "images/p105.png", desc: "Smooth, grassy green tea from the Blue Mountains of the south." },
+  { id: 106, name: "Chamomile & Tulsi", category: "Herbal", price: 499, stock: 18, image: "images/p106.png", desc: "Caffeine-free calming blend of chamomile flowers and holy basil." },
+  { id: 107, name: "Hibiscus Rose Infusion", category: "Herbal", price: 599, stock: 0, image: "images/p107.png", desc: "Tangy hibiscus with rose petals. Lovely iced." },
+  { id: 108, name: "Tea Lover's Sampler Gift Box", category: "Gifts", price: 1899, stock: 9, image: "images/p108.png", desc: "Six of our favourite teas in a wooden gift box with a brewing guide." }
+];
+
+// ---- API START: simulated store backend. DO NOT CHANGE this block. ----
+const API = {
+  // Searches names and descriptions. Returns a Promise of matching product ids.
+  // Like a real server, response time varies with the query.
+  search: function (query) {
+    const q = String(query).trim().toLowerCase();
+    const delay = Math.max(120, 900 - q.length * 140);
+    return new Promise(function (resolve) {
+      setTimeout(function () {
+        resolve(PRODUCTS.filter(function (p) {
+          return p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q);
+        }).map(function (p) { return p.id; }));
+      }, delay);
+    });
+  },
+  // Delivery estimate for an Indian pincode. Resolves { serviceable, days }.
+  // Rejects with Error('INVALID_PINCODE') for anything that is not a valid 6-digit pincode.
+  checkPincode: function (pin) {
+    const zones = { '73': 2, '70': 3, '71': 3, '11': 4, '40': 4, '56': 5, '60': 5, '50': 5 };
+    return new Promise(function (resolve, reject) {
+      setTimeout(function () {
+        if (!/^[1-9][0-9]{5}$/.test(String(pin))) return reject(new Error('INVALID_PINCODE'));
+        const days = zones[String(pin).slice(0, 2)];
+        resolve(days ? { serviceable: true, days: days } : { serviceable: false });
+      }, 400 + Math.random() * 600);
+    });
+  }
+};
+// ---- API END ----
+
+var activeCategory = 'all';
+var currentQuery = '';
+var currentSort = 'default';
+var searchSequence = 0;
+var cart = loadCart();
+var appliedCoupon = '';
+var discount = 0;
+var FREE_SHIPPING = 599;
+var SHIPPING_FEE = 49;
+var MAX_QTY = 5;
+(function addProductStructuredData(){
+  var list={ '@context':'https://schema.org','@type':'ItemList','itemListElement':PRODUCTS.map(function(p,i){
+    var product={'@type':'Product','name':p.name,'description':p.desc,'image':p.image,'offers':{'@type':'Offer','priceCurrency':'INR','price':p.price,'availability':p.stock>0?'https://schema.org/InStock':'https://schema.org/OutOfStock'}};
+    if(p.rating){product.aggregateRating={'@type':'AggregateRating','ratingValue':p.rating,'reviewCount':p.reviews};}
+    return {'@type':'ListItem','position':i+1,'item':product};
+  })};
+  var script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(list);document.head.appendChild(script);
+})();
+function money(n){ return '₹' + Math.round(Number(n)||0).toLocaleString('en-IN'); }
+function loadCart(){
+  try { var saved=JSON.parse(localStorage.getItem('mv_cart')||'[]'); if(!Array.isArray(saved))return [];
+    var out=[]; saved.forEach(function(item){var p=PRODUCTS.find(function(x){return x.id===Number(item.id)});if(!p||p.stock<=0)return;var q=Math.max(1,Math.min(MAX_QTY,p.stock,Math.floor(Number(item.qty)||1)));var old=out.find(function(x){return x.id===p.id});if(old)old.qty=Math.min(MAX_QTY,p.stock,old.qty+q);else out.push({id:p.id,qty:q});});return out;
+  } catch(e){return [];}
+}
+function persistCart(){try{localStorage.setItem('mv_cart',JSON.stringify(cart));}catch(e){}}
+function productFor(id){return PRODUCTS.find(function(p){return p.id===Number(id)});}
+function cartQty(){return cart.reduce(function(n,c){return n+c.qty},0);}
+function subtotal(){return cart.reduce(function(n,c){var p=productFor(c.id);return n+(p?p.price*c.qty:0)},0);}
+function eligibleSubtotal(){return cart.reduce(function(n,c){var p=productFor(c.id);return n+(p&&p.category!=='Gifts'?p.price*c.qty:0)},0);}
+function currentDiscount(){if(appliedCoupon!=='WELCOME10'||subtotal()<399)return 0;return Math.min(150,Math.round(eligibleSubtotal()*10)/100);}
+function escapeText(s){return String(s).replace(/[&<>\"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]});}
+function renderProducts(){var seq=++searchSequence;var query=currentQuery.trim();var base=PRODUCTS.filter(function(p){return activeCategory==='all'||p.category.toLowerCase()===activeCategory.toLowerCase()});if(!query){renderList(base);return;}API.search(query).then(function(ids){if(seq!==searchSequence)return;var matches=new Set(ids);renderList(base.filter(function(p){return matches.has(p.id)}));}).catch(function(){if(seq===searchSequence)renderList(base.filter(function(p){return (p.name+' '+p.desc).toLowerCase().includes(query.toLowerCase())}));});}
+function renderList(list){var sorted=list.slice().sort(function(a,b){if((a.stock<=0)!==(b.stock<=0))return a.stock<=0?1:-1;if(currentSort==='low')return a.price-b.price;if(currentSort==='high')return b.price-a.price;if(currentSort==='name')return a.name.localeCompare(b.name);return a.id-b.id;});var html='';sorted.forEach(function(p){html+='<div class="card"><i class="heart" role="button" tabindex="0" aria-label="Save '+escapeText(p.name)+'" onclick="toggleWish(this)">♡</i><img src="'+p.image+'" alt="'+escapeText(p.name)+' tea product" loading="lazy" data-product="'+p.id+'"><h5>'+escapeText(p.name)+'</h5>'+(p.rating?'<div class="stars">'+p.rating+' / 5 · '+p.reviews+' reviews</div>':'')+'<div class="desc">'+escapeText(p.desc)+'</div><div class="price">'+money(p.price)+'</div>'+(p.stock<=0?'<span class="badge-oos">Sold out</span>':'')+'<button class="btn add-btn" type="button" onclick="addToCart('+p.id+')" '+(p.stock<=0?'disabled':'')+'>'+(p.stock<=0?'Sold out':'Add to cart')+'</button><button class="btn" type="button" onclick="openQuickView('+p.id+')">View details</button></div>';});if(!html)html='<p>No teas match your search. Try another term or category.</p>';document.getElementById('grid').innerHTML=html;document.querySelectorAll('#grid img[data-product]').forEach(function(img){img.addEventListener('click',function(){openQuickView(img.dataset.product)});});}
+function filterProducts(cat,el){activeCategory=cat;document.querySelectorAll('.filter').forEach(function(b){b.classList.toggle('active',b===el)});renderProducts();}
+function sortProducts(){currentSort=document.getElementById('sort').value;renderProducts();}
+document.getElementById('search').addEventListener('input',function(){currentQuery=this.value;renderProducts()});
+function toggleWish(el){if(el&&el.classList)el.classList.toggle('liked');}
+function openQuickView(id){var p=productFor(id);if(!p)return;var html='<img src="'+p.image+'" alt="'+escapeText(p.name)+' tea product"><h2>'+escapeText(p.name)+'</h2><p>'+escapeText(p.desc)+'</p><p>'+money(p.price)+'</p><p>'+(p.stock>0?p.stock+' in stock':'Sold out')+'</p><button class="btn" type="button" onclick="addToCart('+p.id+')" '+(p.stock<=0?'disabled':'')+'>'+(p.stock<=0?'Sold out':'Add to cart')+'</button>';document.getElementById('qv-body').innerHTML=html;document.getElementById('quickview').style.display='block';}
+function addToCart(id){var p=productFor(id);if(!p||p.stock<=0)return;var item=cart.find(function(c){return c.id===p.id});if(item){if(item.qty>=Math.min(MAX_QTY,p.stock)){alert('You can add up to '+Math.min(MAX_QTY,p.stock)+' of this tea.');return;}item.qty++;}else cart.push({id:p.id,qty:1});persistCart();updateCount();if(document.getElementById('cart').style.right==='0px')renderCart();}
+function updateCount(){document.getElementById('cart-count').innerText=cartQty();}
+function openCart(){renderCart();document.getElementById('cart').style.right='0';}
+function closeCart(){document.getElementById('cart').style.right='min(-420px, -100%)';}
+function renderCart(){var items=document.getElementById('cart-items');var html='';cart.forEach(function(c,i){var p=productFor(c.id);if(!p)return;html+='<div class="cart-line"><strong>'+escapeText(p.name)+'</strong><br>'+money(p.price)+' × <button type="button" onclick="minus('+i+')" aria-label="Decrease quantity">−</button> <input class="qty" type="number" min="1" max="'+Math.min(MAX_QTY,p.stock)+'" value="'+c.qty+'" onchange="setQuantity('+i+',this.value)"> <button type="button" onclick="plus('+i+')" aria-label="Increase quantity" '+(c.qty>=Math.min(MAX_QTY,p.stock)?'disabled':'')+'>+</button> <button type="button" onclick="removeItem('+i+')">Remove</button><br><strong>'+money(p.price*c.qty)+'</strong></div>';});items.innerHTML=html||'<p>Your cart is empty.</p>';var sub=subtotal(),disc=currentDiscount(),after=Math.max(0,sub-disc),shipping=after>=FREE_SHIPPING?0:SHIPPING_FEE;document.getElementById('ship-msg').innerText=shipping===0?'Your order qualifies for free shipping.':'Add '+money(FREE_SHIPPING-after)+' after discounts for free shipping.';document.getElementById('ship-fill').style.width=Math.min(100,after/FREE_SHIPPING*100)+'%';document.getElementById('totals').innerHTML='Subtotal: '+money(sub)+'<br>Discount: −'+money(disc)+'<br>Shipping: '+(shipping===0?'Free':money(shipping))+'<br><b>Total: '+money(Math.round(after+shipping))+'</b>';updateCount();}
+function setQuantity(i,value){if(!cart[i])return;var p=productFor(cart[i].id),q=Math.floor(Number(value));if(!Number.isFinite(q)||q<1){removeItem(i);return;}cart[i].qty=Math.min(MAX_QTY,p.stock,q);persistCart();renderCart();}
+function plus(i){if(!cart[i])return;var p=productFor(cart[i].id);cart[i].qty=Math.min(MAX_QTY,p.stock,cart[i].qty+1);persistCart();renderCart();}
+function minus(i){if(!cart[i])return;if(cart[i].qty<=1){removeItem(i);return;}cart[i].qty--;persistCart();renderCart();}
+function removeItem(i){cart.splice(i,1);persistCart();renderCart();}
+function applyCoupon(){var code=document.getElementById('coupon').value.trim().toUpperCase();if(code!=='WELCOME10'){alert('Please enter a valid coupon code.');return;}if(subtotal()<399){alert('WELCOME10 requires a cart subtotal of at least ₹399.');return;}if(eligibleSubtotal()<=0){alert('WELCOME10 does not apply to gift boxes.');return;}appliedCoupon='WELCOME10';discount=currentDiscount();renderCart();}
+function checkPin(){var pin=document.getElementById('pin').value.trim(),result=document.getElementById('pin-result');if(!/^[1-9][0-9]{5}$/.test(pin)){result.innerText='Enter a valid six-digit Indian pincode.';result.style.color='var(--error)';return;}result.innerText='Checking…';var done=false;API.checkPincode(pin).then(function(r){done=true;result.innerText=r.serviceable?'Delivery available in '+r.days+' working days.':'Sorry, this pincode is not serviceable.';result.style.color=r.serviceable?'var(--leaf)':'var(--error)';}).catch(function(err){done=true;result.innerText=err&&err.message==='INVALID_PINCODE'?'Enter a valid six-digit Indian pincode.':'We could not check delivery. Please try again.';result.style.color='var(--error)';}).finally(function(){if(!done)result.innerText='We could not check delivery. Please try again.';});}
+function subscribe(){var email=document.getElementById('nl-email').value.trim();if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){document.getElementById('nl-msg').innerText='Thank you for your interest in Mistvale.';}else{document.getElementById('nl-msg').innerText='Enter a valid email address.';}}
+document.getElementById('checkout').onclick=function(){if(!cart.length){alert('Your cart is empty.');return;}var form=document.getElementById('checkout-form');form.querySelector('[name="items"]').value=JSON.stringify(cart.map(function(c){return {id:c.id,qty:c.qty}}));form.querySelector('[name="coupon"]').value=appliedCoupon;form.submit();};
+renderProducts();renderCart();
+
+</script>
+</body>
+</html>
